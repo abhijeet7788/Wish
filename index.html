@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width,initial-scale=1"/>
-    <title>Happy New Year 2025</title>
+    <title>Happy New Year 2026 💖</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -66,25 +66,19 @@
             align-items: flex-end;
             white-space: nowrap;
         }
-        .cd-box {
-            display: flex; flex-direction: column; align-items: center;
-        }
+        .cd-box { display: flex; flex-direction: column; align-items: center; }
         .cd-num {
             font-size: clamp(1.4rem, 5vw, 3.5rem);
-            font-weight: bold;
-            color: #fff;
+            font-weight: bold; color: #fff;
             text-shadow: 0 0 20px rgba(255,200,100,0.8);
             line-height: 1;
-            min-width: clamp(36px, 8vw, 70px);
-            text-align: center;
+            min-width: clamp(36px, 8vw, 70px); text-align: center;
             transition: color 0.3s;
         }
         .cd-label {
             font-size: clamp(0.45rem, 1.5vw, 0.65rem);
-            color: rgba(255,220,100,0.7);
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            margin-top: 3px;
+            color: rgba(255,220,100,0.7); letter-spacing: 0.1em;
+            text-transform: uppercase; margin-top: 3px;
         }
         .cd-sep {
             font-size: clamp(1.2rem, 4vw, 2.5rem);
@@ -92,7 +86,7 @@
             padding-bottom: clamp(10px, 2vw, 14px);
         }
 
-        /* ── Main text ── */
+        /* ── Hero ── */
         .hero {
             position: fixed; inset: 0; z-index: 10;
             display: flex; flex-direction: column;
@@ -100,152 +94,171 @@
             gap: clamp(6px, 2vh, 14px);
             pointer-events: none;
             padding: 0 16px;
-            /* push down slightly so countdown doesn't overlap */
             padding-top: clamp(80px, 18vw, 120px);
             padding-bottom: clamp(70px, 15vw, 100px);
         }
-        .year-num {
-            font-size: clamp(4rem, 22vw, 14rem);
-            font-weight: bold;
-            background: linear-gradient(135deg, #ffd700, #ff8c00, #ff4500, #ff69b4, #9370db, #00bfff, #ffd700);
-            background-size: 300% 300%;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: rainbow 4s linear infinite, zoomIn 1.5s cubic-bezier(0.22,1,0.36,1) both;
-            filter: drop-shadow(0 0 30px rgba(255,200,100,0.6));
-            line-height: 1;
-        }
-        @keyframes rainbow {
-            0%   { background-position: 0% 50%;  }
-            50%  { background-position: 100% 50%; }
-            100% { background-position: 0% 50%;  }
-        }
-        @keyframes zoomIn {
-            from { transform: scale(0.3); opacity: 0; }
-            to   { transform: scale(1);   opacity: 1; }
-        }
-
         .happy-text {
             font-size: clamp(1.1rem, 5vw, 3.2rem);
-            color: #fff;
-            letter-spacing: 0.08em;
-            text-align: center;
+            color: #fff; letter-spacing: 0.08em; text-align: center;
             text-shadow: 0 0 40px rgba(255,200,100,0.8), 0 2px 8px rgba(0,0,0,0.5);
             animation: fadeSlideUp 1.8s 0.3s cubic-bezier(0.22,1,0.36,1) both;
         }
+        .year-num {
+            font-size: clamp(4rem, 22vw, 14rem);
+            font-weight: bold; line-height: 1;
+            background: linear-gradient(135deg, #ffd700, #ff8c00, #ff4500, #ff69b4, #9370db, #00bfff, #ffd700);
+            background-size: 300% 300%;
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+            animation: rainbow 4s linear infinite, zoomIn 1.5s cubic-bezier(0.22,1,0.36,1) both;
+            filter: drop-shadow(0 0 30px rgba(255,200,100,0.6));
+        }
         .name-text {
-            font-size: clamp(1.3rem, 6vw, 3rem);
-            font-style: italic;
-            text-align: center;
+            font-size: clamp(1.3rem, 6vw, 3rem); font-style: italic; text-align: center;
             background: linear-gradient(90deg, #ff69b4, #ff8c00, #ffd700, #ff69b4);
             background-size: 300% 300%;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
             animation: rainbow 3s linear infinite, fadeSlideUp 2s 0.5s cubic-bezier(0.22,1,0.36,1) both;
             filter: drop-shadow(0 0 12px rgba(255,100,180,0.6));
             letter-spacing: 0.06em;
         }
+        .wish-text {
+            font-size: clamp(0.85rem, 3vw, 1.2rem); color: #fff; text-align: center;
+            font-style: italic; line-height: 1.9;
+            padding: 16px 32px; background: rgba(0,0,0,0.3); border-radius: 12px;
+            max-width: 85vw; text-shadow: 0 1px 6px rgba(0,0,0,0.8);
+            animation: fadeSlideUp 2s 0.7s cubic-bezier(0.22,1,0.36,1) both;
+            border: 1px solid rgba(255,200,150,0.15);
+        }
         .sub-text {
             font-size: clamp(0.75rem, 3.5vw, 1.4rem);
-            color: rgba(255,220,150,0.85);
-            letter-spacing: 0.15em;
-            text-align: center;
+            color: rgba(255,220,150,0.85); letter-spacing: 0.15em; text-align: center;
             animation: fadeSlideUp 2s 0.6s cubic-bezier(0.22,1,0.36,1) both;
+        }
+        @keyframes rainbow {
+            0%   { background-position: 0% 50%; }
+            50%  { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        @keyframes zoomIn {
+            from { transform: scale(0.3); opacity: 0; }
+            to   { transform: scale(1);   opacity: 1; }
         }
         @keyframes fadeSlideUp {
             from { transform: translateY(40px); opacity: 0; }
             to   { transform: translateY(0);    opacity: 1; }
         }
 
-        /* ── Fireworks canvas ── */
-        #fireworks-canvas {
-            position: fixed; inset: 0; z-index: 5;
-            pointer-events: none;
-        }
+        /* ── Fireworks ── */
+        #fireworks-canvas { position: fixed; inset: 0; z-index: 5; pointer-events: none; }
 
-        /* ── Ground snow ── */
+        /* ── Ground ── */
         .ground {
-            position: fixed; bottom: 0; left: 0;
-            width: 100%; height: clamp(40px, 8vh, 70px);
-            z-index: 11;
+            position: fixed; bottom: 0; left: 0; width: 100%;
+            height: clamp(40px, 8vh, 70px); z-index: 11;
             background: linear-gradient(to top, #ddeeff 0%, #c8dff5 50%, transparent 100%);
-            border-radius: 60% 60% 0 0 / 25px 25px 0 0;
-            filter: blur(1px);
+            border-radius: 60% 60% 0 0 / 25px 25px 0 0; filter: blur(1px);
         }
 
         /* ── Buttons ── */
         .controls {
-            position: fixed;
-            bottom: clamp(10px, 3vh, 24px);
-            left: 50%;
-            transform: translateX(-50%);
-            z-index: 30;
-            display: flex; gap: 10px;
-            flex-wrap: wrap;
-            justify-content: center;
-            width: 90%;
+            position: fixed; bottom: clamp(10px, 3vh, 24px); left: 50%;
+            transform: translateX(-50%); z-index: 30;
+            display: flex; gap: 10px; flex-wrap: wrap;
+            justify-content: center; width: 90%;
         }
         .btn {
-            padding: clamp(8px, 2vw, 10px) clamp(16px, 4vw, 22px);
-            border: 1px solid rgba(255,200,100,0.4);
-            border-radius: 999px;
-            background: rgba(10,5,30,0.6);
-            color: rgba(255,230,150,0.9);
-            font-size: clamp(0.8rem, 3vw, 0.95rem);
-            cursor: pointer;
-            backdrop-filter: blur(8px);
-            transition: background 0.2s, border-color 0.2s;
-            /* bigger tap target on mobile */
-            min-height: 44px;
-            touch-action: manipulation;
+            padding: clamp(8px,2vw,10px) clamp(16px,4vw,22px);
+            border: 1px solid rgba(255,200,100,0.4); border-radius: 999px;
+            background: rgba(10,5,30,0.6); color: rgba(255,230,150,0.9);
+            font-size: clamp(0.8rem,3vw,0.95rem); cursor: pointer;
+            backdrop-filter: blur(8px); transition: background 0.2s, border-color 0.2s;
+            min-height: 44px; touch-action: manipulation; font-family: Georgia, serif;
         }
         .btn:hover, .btn:active {
-            background: rgba(80,30,10,0.7);
-            border-color: rgba(255,200,100,0.9);
+            background: rgba(80,30,10,0.7); border-color: rgba(255,200,100,0.9);
         }
 
-        /* ── Overlay message (after NYE) ── */
+        /* ── NYE popup ── */
         #ny-message {
-            display: none;
-            position: fixed; inset: 0; z-index: 25;
+            display: none; position: fixed; inset: 0; z-index: 25;
             align-items: center; justify-content: center;
-            background: rgba(0,0,0,0.5);
-            padding: 20px;
+            background: rgba(0,0,0,0.5); padding: 20px;
         }
         #ny-message.show { display: flex; animation: fadeIn 1s ease; }
         .msg-box {
             text-align: center;
-            padding: clamp(24px, 6vw, 40px) clamp(20px, 8vw, 60px);
-            border: 1px solid rgba(255,200,100,0.3);
-            border-radius: 20px;
-            background: rgba(5,0,20,0.8);
-            backdrop-filter: blur(16px);
+            padding: clamp(24px,6vw,40px) clamp(20px,8vw,60px);
+            border: 1px solid rgba(255,200,100,0.3); border-radius: 20px;
+            background: rgba(5,0,20,0.8); backdrop-filter: blur(16px);
             box-shadow: 0 0 60px rgba(255,200,100,0.2);
-            animation: popIn 0.8s cubic-bezier(0.22,1,0.36,1) both;
-            max-width: 90vw;
+            animation: popIn 0.8s cubic-bezier(0.22,1,0.36,1) both; max-width: 90vw;
         }
         .msg-box h2 {
-            font-size: clamp(1.5rem, 6vw, 3.5rem);
+            font-size: clamp(1.5rem,6vw,3.5rem);
             background: linear-gradient(90deg, #ffd700, #ff8c00, #ff69b4);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-            background-clip: text;
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
             margin-bottom: 12px;
         }
-        .msg-box p {
-            color: rgba(255,220,150,0.85);
-            font-size: clamp(0.85rem, 3vw, 1.1rem);
-            letter-spacing: 0.08em;
-        }
+        .msg-box p { color: rgba(255,220,150,0.85); font-size: clamp(0.85rem,3vw,1.1rem); letter-spacing: 0.08em; }
         @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
-        @keyframes popIn  {
-            from { transform: scale(0.5); opacity:0; }
-            to   { transform: scale(1);   opacity:1; }
+        @keyframes popIn  { from { transform:scale(0.5); opacity:0; } to { transform:scale(1); opacity:1; } }
+
+        /* ── Splash ── */
+        #splash {
+            position: fixed; inset: 0; z-index: 100;
+            background: radial-gradient(ellipse at 50% 50%, #0a0020 0%, #000008 100%);
+            display: flex; flex-direction: column;
+            align-items: center; justify-content: center;
+            gap: 16px; cursor: pointer; transition: opacity 0.8s ease; padding: 20px;
+        }
+        #splash.hide { opacity: 0; pointer-events: none; }
+        .splash-emoji { font-size: clamp(3rem,15vw,7rem); animation: float 2s ease-in-out infinite alternate; }
+        @keyframes float { from { transform:translateY(0); } to { transform:translateY(-16px); } }
+        .splash-title {
+            font-size: clamp(1.8rem,7vw,4rem); font-weight: bold; text-align: center;
+            background: linear-gradient(135deg, #ffd700, #ff69b4, #00bfff, #ffd700);
+            background-size: 300% 300%;
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+            animation: rainbow 3s linear infinite;
+            filter: drop-shadow(0 2px 8px rgba(0,0,0,0.8));
+        }
+        .splash-btn {
+            margin-top: 10px;
+            padding: clamp(12px,3vw,16px) clamp(30px,8vw,60px);
+            border: 2px solid rgba(255,200,100,0.6); border-radius: 999px;
+            background: rgba(255,180,50,0.1); color: #ffd700;
+            font-family: Georgia, serif; font-size: clamp(1rem,4vw,1.3rem);
+            letter-spacing: 0.1em; cursor: pointer; backdrop-filter: blur(8px);
+            animation: pulseBtn 1.5s ease-in-out infinite alternate;
+            touch-action: manipulation; min-height: 44px;
+        }
+        @keyframes pulseBtn {
+            from { box-shadow:0 0 10px rgba(255,200,100,0.3); border-color:rgba(255,200,100,0.4); }
+            to   { box-shadow:0 0 30px rgba(255,200,100,0.8); border-color:rgba(255,200,100,1); }
+        }
+        .splash-stars {
+            position: absolute; inset: 0; z-index: -1;
+            background-image:
+                radial-gradient(1px 1px at 15% 20%, #fff 0%, transparent 100%),
+                radial-gradient(1px 1px at 30% 50%, #ccf 0%, transparent 100%),
+                radial-gradient(1px 1px at 50% 10%, #fff 0%, transparent 100%),
+                radial-gradient(1px 1px at 70% 70%, #aaf 0%, transparent 100%),
+                radial-gradient(1px 1px at 85% 30%, #fff 0%, transparent 100%),
+                radial-gradient(1.5px 1.5px at 40% 80%, #fff 0%, transparent 100%),
+                radial-gradient(1.5px 1.5px at 60% 40%, #fff 0%, transparent 100%);
+            animation: twinkle 3s ease-in-out infinite alternate;
         }
     </style>
 </head>
 <body>
+
+<!-- Splash -->
+<div id="splash" onclick="openMain()">
+    <div class="splash-stars"></div>
+    <div class="splash-emoji">💖</div>
+    <div class="splash-title">Happy New Year<br>2026</div>
+    <button class="splash-btn" onclick="openMain()">Click Here ✨</button>
+</div>
 
 <div class="stars"></div>
 <div class="moon"></div>
@@ -267,12 +280,12 @@
     <div class="happy-text">✨ Happy New Year ✨</div>
     <div class="year-num">2026</div>
     <div class="name-text">Dear Mayuri 💖</div>
+    <div class="wish-text">May this year be kind and bring you happiness.<br>No cry, No tear, Just Smiles. 🌸</div>
     <div class="sub-text">नवीन वर्षाच्या शुभेच्छा 🎉</div>
 </div>
 
 <div class="ground"></div>
 
-<!-- NYE popup -->
 <div id="ny-message">
     <div class="msg-box">
         <h2>🎆 Happy New Year! 🎆</h2>
@@ -280,142 +293,94 @@
     </div>
 </div>
 
+<audio id="bg-audio" loop><source src="song.mp4" type="audio/mp4"></audio>
+
 <div class="controls">
     <button class="btn" onclick="launchBurst()">🎆 Fireworks</button>
     <button class="btn" onclick="toggleSnow()">❄️ Snow</button>
+    <button class="btn" id="music-btn" onclick="toggleMusic()">🎵 Music</button>
 </div>
 
-<!-- Snowflakes -->
 <script src="https://unpkg.com/magic-snowflakes/dist/snowflakes.min.js"></script>
-
 <script>
-/* ─── Countdown ─── */
-function updateCountdown() {
-    var now    = new Date();
-    var target = new Date(now.getFullYear() + 1, 0, 1); // Jan 1 next year
-    var diff   = target - now;
-    if (diff <= 0) {
-        document.getElementById('ny-message').classList.add('show');
-        launchBurst(); launchBurst(); launchBurst();
-        return;
-    }
-    var d = Math.floor(diff / 86400000);
-    var h = Math.floor((diff % 86400000) / 3600000);
-    var m = Math.floor((diff % 3600000)  / 60000);
-    var s = Math.floor((diff % 60000)    / 1000);
+/* ── Splash ── */
+function openMain() {
+    var splash = document.getElementById('splash');
+    splash.classList.add('hide');
+    setTimeout(function(){ splash.style.display='none'; }, 900);
+    audio.play().catch(function(){});
+    musicOn = true;
+    document.getElementById('music-btn').textContent = '🔇 Mute';
+}
+
+/* ── Music ── */
+var audio = document.getElementById('bg-audio');
+var musicOn = false;
+audio.volume = 0.5;
+function toggleMusic() {
+    musicOn ? audio.pause() : audio.play();
+    musicOn = !musicOn;
+    document.getElementById('music-btn').textContent = musicOn ? '🔇 Mute' : '🎵 Music';
+}
+
+/* ── Countdown ── */
+function updateCD() {
+    var now = new Date(), target = new Date(now.getFullYear()+1,0,1), diff = target - now;
+    if (diff <= 0) { document.getElementById('ny-message').classList.add('show'); return; }
+    var d=Math.floor(diff/86400000), h=Math.floor(diff%86400000/3600000),
+        m=Math.floor(diff%3600000/60000), s=Math.floor(diff%60000/1000);
     document.getElementById('cd-d').textContent = String(d).padStart(2,'0');
     document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
     document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
     document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
-    // Flash seconds
     var el = document.getElementById('cd-s');
     el.style.color = '#ffd700';
-    setTimeout(function(){ el.style.color = '#fff'; }, 400);
+    setTimeout(function(){ el.style.color='#fff'; }, 400);
 }
-setInterval(updateCountdown, 1000);
-updateCountdown();
+setInterval(updateCD, 1000); updateCD();
 
-/* ─── Snowflakes ─── */
+/* ── Snow ── */
 var isMobile = window.innerWidth < 600;
-var sf = new Snowflakes({ count: isMobile ? 30 : 60, minSize: 8, maxSize: isMobile ? 22 : 35, speed: 1, wind: true, color: '#cce8ff' });
+var sf = new Snowflakes({ count: isMobile?30:60, minSize:8, maxSize:isMobile?22:35, speed:1, wind:true, color:'#cce8ff' });
 var sfOn = true;
-function toggleSnow() {
-    sfOn ? sf.stop() : sf.start();
-    sfOn = !sfOn;
-}
+function toggleSnow() { sfOn ? sf.stop() : sf.start(); sfOn = !sfOn; }
 
-/* ─── Fireworks ─── */
-var canvas  = document.getElementById('fireworks-canvas');
-var ctx     = canvas.getContext('2d');
-var particles = [];
-
-function resize() {
-    canvas.width  = window.innerWidth;
-    canvas.height = window.innerHeight;
-}
-resize();
-window.addEventListener('resize', resize);
-
-function rand(a, b) { return Math.random() * (b - a) + a; }
-
+/* ── Fireworks ── */
+var canvas = document.getElementById('fireworks-canvas'), ctx = canvas.getContext('2d'), particles = [];
+function resize(){ canvas.width=window.innerWidth; canvas.height=window.innerHeight; }
+resize(); window.addEventListener('resize', resize);
+function rand(a,b){ return Math.random()*(b-a)+a; }
 var COLORS = ['#ffd700','#ff4500','#ff69b4','#00cfff','#9370db','#90ee90','#ff8c00','#fff'];
-
-function Particle(x, y) {
-    this.x  = x; this.y  = y;
-    this.vx = rand(-8, 8);
-    this.vy = rand(-13, 2);
-    this.alpha = 1;
-    this.color = COLORS[Math.floor(Math.random() * COLORS.length)];
-    this.size  = rand(2, 6);
-    this.decay = rand(0.010, 0.020);
-    this.gravity = 0.18;
-    this.trail = [];
+function Particle(x,y){
+    this.x=x; this.y=y; this.vx=rand(-8,8); this.vy=rand(-13,2);
+    this.alpha=1; this.color=COLORS[Math.floor(Math.random()*COLORS.length)];
+    this.size=rand(2,6); this.decay=rand(0.010,0.020); this.gravity=0.18; this.trail=[];
 }
-Particle.prototype.update = function() {
-    this.trail.push({ x: this.x, y: this.y });
-    if (this.trail.length > 6) this.trail.shift();
-    this.vy += this.gravity;
-    this.x  += this.vx;
-    this.y  += this.vy;
-    this.vx *= 0.98;
-    this.alpha -= this.decay;
+Particle.prototype.update=function(){
+    this.trail.push({x:this.x,y:this.y});
+    if(this.trail.length>6) this.trail.shift();
+    this.vy+=this.gravity; this.x+=this.vx; this.y+=this.vy; this.vx*=0.98; this.alpha-=this.decay;
 };
-Particle.prototype.draw = function() {
+Particle.prototype.draw=function(){
     ctx.save();
-    for (var i = 0; i < this.trail.length; i++) {
-        ctx.globalAlpha = (this.alpha * i) / this.trail.length * 0.4;
-        ctx.beginPath();
-        ctx.arc(this.trail[i].x, this.trail[i].y, this.size * 0.6, 0, Math.PI * 2);
-        ctx.fillStyle = this.color;
-        ctx.fill();
+    for(var i=0;i<this.trail.length;i++){
+        ctx.globalAlpha=(this.alpha*i)/this.trail.length*0.4;
+        ctx.beginPath(); ctx.arc(this.trail[i].x,this.trail[i].y,this.size*0.6,0,Math.PI*2);
+        ctx.fillStyle=this.color; ctx.fill();
     }
-    ctx.globalAlpha = this.alpha;
-    ctx.beginPath();
-    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-    ctx.fillStyle = this.color;
-    ctx.shadowColor = this.color;
-    ctx.shadowBlur = 8;
-    ctx.fill();
-    ctx.restore();
+    ctx.globalAlpha=this.alpha; ctx.beginPath(); ctx.arc(this.x,this.y,this.size,0,Math.PI*2);
+    ctx.fillStyle=this.color; ctx.shadowColor=this.color; ctx.shadowBlur=8; ctx.fill(); ctx.restore();
 };
-
-function burst(x, y, count) {
-    count = count || 130;
-    for (var i = 0; i < count; i++) {
-        particles.push(new Particle(x, y));
-    }
-}
-
-function launchBurst() {
-    var x = rand(canvas.width  * 0.1, canvas.width  * 0.9);
-    var y = rand(canvas.height * 0.05, canvas.height * 0.55);
-    burst(x, y);
-}
-
-function launchDouble() {
-    launchBurst();
-    setTimeout(function() {
-        var x2 = rand(canvas.width  * 0.1, canvas.width  * 0.9);
-        var y2 = rand(canvas.height * 0.05, canvas.height * 0.55);
-        burst(x2, y2);
-    }, 300);
-}
-
-// Auto fireworks every 1s
-setInterval(launchDouble, 1000);
-// Burst at start
-setTimeout(launchBurst, 200);
-setTimeout(launchBurst, 500);
-setTimeout(launchBurst, 800);
-setTimeout(launchBurst, 1100);
-
-function loop() {
-    ctx.fillStyle = 'rgba(0,0,0,0.18)';
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
-    for (var i = particles.length - 1; i >= 0; i--) {
-        particles[i].update();
-        particles[i].draw();
-        if (particles[i].alpha <= 0) particles.splice(i, 1);
+function burst(x,y){ for(var i=0;i<130;i++) particles.push(new Particle(x,y)); }
+function launchBurst(){ burst(rand(canvas.width*0.1,canvas.width*0.9), rand(canvas.height*0.05,canvas.height*0.55)); }
+function launchDouble(){ launchBurst(); setTimeout(launchBurst,300); }
+setInterval(launchDouble,1000);
+[200,500,800,1100].forEach(function(d){ setTimeout(launchBurst,d); });
+function loop(){
+    ctx.fillStyle='rgba(0,0,0,0.18)'; ctx.fillRect(0,0,canvas.width,canvas.height);
+    for(var i=particles.length-1;i>=0;i--){
+        particles[i].update(); particles[i].draw();
+        if(particles[i].alpha<=0) particles.splice(i,1);
     }
     requestAnimationFrame(loop);
 }
