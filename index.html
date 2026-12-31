@@ -324,6 +324,8 @@ function toggleMusic() {
 }
 
 /* ── Year and countdown ── */
+var countdownYear = new Date().getFullYear() + 1;
+
 function updateYear() {
     var year = new Date().getFullYear();
     document.title = 'Happy New Year ' + year + ' 💖';
@@ -335,8 +337,15 @@ updateYear();
 
 function updateCD() {
     updateYear();
-    var now = new Date(), target = new Date(now.getFullYear()+1,0,1), diff = target - now;
-    if (diff <= 0) { document.getElementById('ny-message').classList.add('show'); return; }
+    var now = new Date(), target = new Date(countdownYear,0,1), diff = target - now;
+    if (diff <= 0) {
+        document.getElementById('cd-d').textContent = '00';
+        document.getElementById('cd-h').textContent = '00';
+        document.getElementById('cd-m').textContent = '00';
+        document.getElementById('cd-s').textContent = '00';
+        document.getElementById('ny-message').classList.add('show');
+        return;
+    }
     var d=Math.floor(diff/86400000), h=Math.floor(diff%86400000/3600000),
         m=Math.floor(diff%3600000/60000), s=Math.floor(diff%60000/1000);
     document.getElementById('cd-d').textContent = String(d).padStart(2,'0');
