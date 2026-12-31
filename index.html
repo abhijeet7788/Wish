@@ -256,7 +256,7 @@
 <div id="splash" onclick="openMain()">
     <div class="splash-stars"></div>
     <div class="splash-emoji">💖</div>
-    <div class="splash-title">Happy New Year<br>2026</div>
+    <div class="splash-title">Happy New Year<br><span id="splash-year">2026</span></div>
     <button class="splash-btn" onclick="openMain()">Click Here ✨</button>
 </div>
 
@@ -278,7 +278,7 @@
 <!-- Hero -->
 <div class="hero">
     <div class="happy-text">✨ Happy New Year ✨</div>
-    <div class="year-num">2026</div>
+    <div class="year-num" id="year-num">2026</div>
     <div class="name-text">Dear Mayuri 💖</div>
     <div class="wish-text">May this year be kind and bring you happiness.<br>No cry, No tear, Just Smiles. 🌸</div>
     <div class="sub-text">नवीन वर्षाच्या शुभेच्छा 🎉</div>
@@ -289,7 +289,7 @@
 <div id="ny-message">
     <div class="msg-box">
         <h2>🎆 Happy New Year! 🎆</h2>
-        <p>Welcome to 2026 — नवीन वर्षाच्या हार्दिक शुभेच्छा!</p>
+        <p>Welcome to <span id="welcome-year">2026</span> — नवीन वर्षाच्या हार्दिक शुभेच्छा!</p>
     </div>
 </div>
 
@@ -323,8 +323,18 @@ function toggleMusic() {
     document.getElementById('music-btn').textContent = musicOn ? '🔇 Mute' : '🎵 Music';
 }
 
-/* ── Countdown ── */
+/* ── Year and countdown ── */
+function updateYear() {
+    var year = new Date().getFullYear();
+    document.title = 'Happy New Year ' + year + ' 💖';
+    document.getElementById('splash-year').textContent = year;
+    document.getElementById('year-num').textContent = year;
+    document.getElementById('welcome-year').textContent = year;
+}
+updateYear();
+
 function updateCD() {
+    updateYear();
     var now = new Date(), target = new Date(now.getFullYear()+1,0,1), diff = target - now;
     if (diff <= 0) { document.getElementById('ny-message').classList.add('show'); return; }
     var d=Math.floor(diff/86400000), h=Math.floor(diff%86400000/3600000),
